@@ -16,4 +16,5 @@ HOT_UPDATER_APP_BASE_URL=${process.env.HOT_UPDATER_APP_BASE_URL}
 export default defineConfig({
   envDir: "./config", // Load .env files from ./config directory
   envPrefix: "HOT_UPDATER_", // Only expose variables with MY_APP_ prefix
+  runtimeTarget: 'hermes',
 });
